@@ -88,6 +88,7 @@
     $("#headline").dataset.to = C.headline.value;
     $("#headline").dataset.dec = C.headline.decimals || 0;
     $("#headlineSuffix").textContent = C.headline.suffix;
+    if ($("#heroReach")) $("#heroReach").textContent = C.headline.value + C.headline.suffix;
   }
 
   function renderContact() {
@@ -134,6 +135,8 @@
     var old = $("img.poster-img", p);
     if (old && old.getAttribute("src") !== img) { p.removeChild(old); old = null; }
     if (img && !old) p.insertAdjacentHTML("afterbegin", posterImg(img, ttl(L), "poster-img"));
+    // A real poster carries its own title, so hide the drawn one (the image's onerror removes this again).
+    p.classList.toggle("has-img", !!img);
   }
 
   function renderContent() { renderLead(); renderContact(); renderShorts(); renderLong(); renderReach(); }

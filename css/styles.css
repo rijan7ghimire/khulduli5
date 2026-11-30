@@ -1094,3 +1094,18 @@ h1, h2, h3, .lede, .big-num, .mail-link { font-kerning: normal; }
 
 /* ---------- the admin page's preview of unsaved changes (/?preview=draft) ---------- */
 .preview-badge { position: fixed; z-index: 95; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%); margin: 0; padding: 8px 16px; border-radius: 999px; background: var(--ember); color: #1a0d04; font-size: 13.5px; font-weight: 600; white-space: nowrap; pointer-events: none; }
+
+/* ---------- owner fixes, 2026-11-30 ---------- */
+/* The headline number on the first screen, so a sponsor sees the reach without scrolling. */
+.hero-reach { margin-top: 18px; }
+.hero-reach a { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; color: var(--ink-2); font-size: 17px; text-decoration: none; }
+.hero-reach b { font-family: var(--display); font-weight: var(--w-title, 900); font-size: clamp(40px, 9vw, 56px); line-height: 1.1; color: var(--ember-2); }
+.hero-reach a:hover span { color: var(--ink); }
+/* Services: a short, straight rise. The old tilt could be caught half way and looked like a broken card. */
+.svc.reveal, .svc.reveal:nth-child(even) { transform: translateY(24px); transform-origin: 50% 50%; }
+.svc.reveal.in { transform: none; }
+.svc:nth-child(2) { --d: 60ms; } .svc:nth-child(3) { --d: 120ms; } .svc:nth-child(4) { --d: 180ms; }
+/* Footer word: was 27vw tall at 6% opacity, which read as an empty gap on desktop. */
+.foot-giant { line-height: 1.3; }
+.foot-giant span { font-size: min(27vw, 220px); padding-bottom: .12em; color: rgba(var(--ink-rgb), .09); }
+@media (prefers-reduced-motion: reduce) { .svc.reveal, .svc.reveal:nth-child(even) { transform: none; } }

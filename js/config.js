@@ -55,29 +55,29 @@ window.KHULDULI = {
       extra: "429K likes · 350K+ Instagram views",
       link: "https://www.tiktok.com/@khulduli.np/video/7705068120838294791",
       video: "", yt: "", tiktok: "7705068120838294791",
-      poster: "", tone: ["#ff7a1a", "#5a1206"], lead: true },
+      poster: "assets/posters/bhaitika.jpg", tone: ["#ff7a1a", "#5a1206"], lead: true, latest: true },
     { id: "saat-minute", title: "सात मिनेट", titleEn: "Seven Minutes", en: "A short film",
       platform: "Facebook", result: "1.41M", unit: { en: "views", ne: "भ्युज" }, extra: "",
       link: "https://www.facebook.com/khulduli.np",
       video: "", yt: "", tiktok: "",
-      poster: "", tone: ["#3f7cff", "#0a1436"] },
+      poster: "assets/posters/saat-minute.jpg", tone: ["#3f7cff", "#0a1436"] },
     { id: "manthan", title: "मन्थन", titleEn: "Manthan", en: "The churning of the ocean",
       platform: "Facebook", result: "280K", unit: { en: "views", ne: "भ्युज" }, extra: "",
-      link: "https://www.facebook.com/khulduli.np",
+      link: "https://www.youtube.com/shorts/efWy-iv3lMc",
       video: "", yt: "efWy-iv3lMc", tiktok: "",
-      poster: "", tone: ["#19c3a6", "#04201f"] },
+      poster: "assets/posters/manthan.jpg", tone: ["#19c3a6", "#04201f"] },
     { id: "indrajatra", title: "इन्द्रजात्रा", titleEn: "Indra Jatra", en: "Why is Indra tied up every year?",
       platform: "Instagram", result: "146.7K", unit: { en: "views", ne: "भ्युज" }, extra: "",
-      link: "https://www.instagram.com/khulduli_/",
+      link: "https://www.youtube.com/shorts/FApswtvrHIE",
       video: "", yt: "FApswtvrHIE", tiktok: "",
-      poster: "", tone: ["#e5484d", "#2a0508"] }
+      poster: "assets/posters/indrajatra.jpg", tone: ["#e5484d", "#2a0508"] }
   ],
 
   // More reels for the rail and reel mode. Same fields as above, no result needed.
   moreReels: [
     // `latest: true` puts this film in the frame at the top of the page. Move the flag when a new film is out.
     { title: "छठ", titleEn: "Chhath", en: "Why is the first offering made to the setting sun?", platform: "TikTok",
-      tiktok: "7707235293102968065", latest: true,
+      tiktok: "7707235293102968065", poster: "assets/posters/chhath.jpg",
       link: "https://www.tiktok.com/@khulduli.np/video/7707235293102968065" },
     { title: "शेकल्टन इफेक्ट", titleEn: "The Shackleton Effect", en: "Why Dashain no longer feels the same", yt: "RedeIJitdlQ",
       link: "https://www.youtube.com/shorts/RedeIJitdlQ" },
